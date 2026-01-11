@@ -1,0 +1,59 @@
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+!example.tfvars
+!example.tfvars.json
+
+# Terraform directories
+.terraform/
+.terraform.lock.hcl
+
+# Terraform CLI output
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+.project
+.classpath
+.c9/
+*.sublime-workspace
+
+# OS specific files
+Thumbs.db
+.DS_Store
+
+# Terraform backup files
+*.backup
+*.bak
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Log files
+*.log
+
+# Local terraform modules
+**/local_modules/
+
+# Ignore plan files
+*.tfplan
